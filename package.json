@@ -1,0 +1,63 @@
+{
+  "name": "bare-di",
+  "version": "0.1.0",
+  "description": "A bare-bones, type-safe dependency-injection container for TypeScript. Build a nested object graph from just a root class and its constituents — with singletons, per-scope instances and lazy refs.",
+  "type": "module",
+  "license": "MIT",
+  "author": "WjcmeAFJb",
+  "homepage": "https://WjcmeAFJb.github.io/bare-di/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WjcmeAFJb/bare-di.git"
+  },
+  "bugs": {
+    "url": "https://github.com/WjcmeAFJb/bare-di/issues"
+  },
+  "keywords": [
+    "dependency-injection",
+    "di",
+    "ioc",
+    "container",
+    "typescript",
+    "scope",
+    "scoped",
+    "singleton",
+    "nestjs"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsgo -p tsconfig.build.json",
+    "typecheck": "tsgo -p tsconfig.json",
+    "lint": "oxlint",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "docs:build": "node scripts/build-docs.mjs",
+    "prepack": "pnpm run build"
+  },
+  "packageManager": "pnpm@10.33.0",
+  "devDependencies": {
+    "@types/markdown-it": "^14.1.2",
+    "@types/node": "^25.9.1",
+    "@typescript/native-preview": "7.0.0-dev.20260527.2",
+    "markdown-it": "^14.2.0",
+    "oxlint": "^1.67.0",
+    "vitest": "^4.1.7"
+  }
+}
